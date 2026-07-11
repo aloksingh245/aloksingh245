@@ -196,13 +196,10 @@ https://leetcode.com/u/aloksingh245/
 
 # 🎯 2026 Goals
 
-✅ Master System Design
-
-✅ Build Distributed Systems
-
-✅ Contribute to Open Source
-
-✅ Become an SDE-1
+- [ ] Master System Design
+- [ ] Build Distributed Systems
+- [ ] Contribute to Open Source
+- [ ] Become an SDE-1
 
 
 ---

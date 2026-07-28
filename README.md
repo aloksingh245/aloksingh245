@@ -81,7 +81,7 @@ https://www.linkedin.com/in/alok-kumar-singh-1365631a1/
 
 ### 📄 Resume
 
-https://drive.google.com/file/d/18lc-Rg6bb5xqmjFH23IOxGk5I0uMEl65/view?usp=sharing
+https://drive.google.com/file/d/14HA2_vUxQCIUrgF0Q1HY3RsxOqsff7vd/view?usp=sharing
 
 ### 💻 LeetCode
 
